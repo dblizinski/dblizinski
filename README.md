@@ -34,15 +34,6 @@ Founder of [The Product Manager's Journal](https://theproductmanagersjournal.com
 📫 Reach me: dblizinski@gmail.com | [LinkedIn](https://linkedin.com/in/danblizinski)
 ```
 
-## Pinned Repository Descriptions (to update)
-
-If you're pinning repositories to your profile, here are optimized descriptions:
-
-**openwater-commons:**
-```
-🏥 Central hub for Openwater's open-source medical device ecosystem | Vision, governance, roadmap | Apache 2.0
-```
-
 **OpenLIFU-python:**
 ```
 🧠 Open-source Low Intensity Focused Ultrasound toolbox | Democratizing neuromodulation research | Python
